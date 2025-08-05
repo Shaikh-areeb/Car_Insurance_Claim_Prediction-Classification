@@ -111,7 +111,32 @@ Used standard classification metrics for evaluation:
 
 ## 📊 Results
 
-### ✅ Best Performing Model: Random Forest
+### ✅ Best Performing Model: Random Forest Classifier
 
-#### 📘 Training Set:
+#### 📘 Training Set Classification Report
+
+| Class | Precision | Recall | F1-Score | Support |
+|-------|-----------|--------|----------|---------|
+| 0     | 1.00      | 0.98   | 0.99     | 38270   |
+| 1     | 0.98      | 1.00   | 0.99     | 38511   |
+| **Accuracy** |       |        | **0.99** | 76781   |
+
+#### 📙 Test Set Classification Report
+
+| Class | Precision | Recall | F1-Score | Support |
+|-------|-----------|--------|----------|---------|
+| 0     | 1.00      | 0.94   | 0.97     | 16574   |
+| 1     | 0.95      | 1.00   | 0.97     | 16333   |
+| **Accuracy** |       |        | **0.97** | 32907   |
+
+The Random Forest model achieved **99% accuracy on training data** and **97% on test data**, showing excellent generalization and balanced performance.
+
+---
+
+## 🧾 Conclusion
+
+- Built a robust ML model to predict car insurance claims.
+- Performed complete data preprocessing, class balancing, feature analysis, and model comparison.
+- **Random Forest** delivered the best performance and is suitable for real-world deployment in the insurance domain.
+
 
