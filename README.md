@@ -14,9 +14,6 @@ This project focuses on predicting whether a customer will make a **car insuranc
 - [Model Building & Evaluation](#model-building--evaluation)
 - [Results](#results)
 - [Conclusion](#conclusion)
-- [Repository Structure](#repository-structure)
-- [Future Work](#future-work)
-- [Contact](#contact)
 
 ---
 
